@@ -519,7 +519,8 @@ impl Parameters for MainNetwork {
             NetworkUpgrade::Nu6 => Some(BlockHeight(2_726_400)),
             NetworkUpgrade::Nu6_1 => Some(BlockHeight(3_146_400)),
             NetworkUpgrade::Nu6_2 => Some(BlockHeight(3_364_600)),
-            NetworkUpgrade::Nu6_3 => None,
+            // NU6.3 (Ironwood) Mainnet activation height per ZIP 258.
+            NetworkUpgrade::Nu6_3 => Some(BlockHeight(3_428_143)),
             NetworkUpgrade::Nu7 => None,
         }
     }
